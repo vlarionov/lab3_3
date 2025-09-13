@@ -1,0 +1,91 @@
+body {
+    height:960px;
+    width:1440px;
+    background-color:hsl(212, 45%, 89%);
+    font-family: 'Outfit', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media screen and (max-width: 600px) {
+  body {
+    height:812px;
+    width:375px;
+    background-color:hsl(212, 45%, 89%);
+    font-family: 'Outfit', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+.content{
+    height: 499px;
+    width: 320px;
+    background-color: white;
+    border-radius:20px;
+    /* margin-left: auto;
+    margin-right: auto; */
+    /*margin-top: auto;
+    margin-bottom: auto;*/
+    display:flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    /* justify-content: space-evenly; */
+    gap:24px;
+    margin:16px;
+
+    
+}
+
+/* .image{
+    padding-top:16px;
+} */
+
+#qrCode{
+    margin-top:16px;
+    width:288px;
+    height:288px;
+    border-radius:10px;
+    /* margin-left: auto;
+    margin-right: auto; */
+    margin-left:auto;
+    margin-right:auto;
+    
+}
+
+.text{
+    width: 288px;
+    display:flex;
+    flex-direction:column;
+    margin-left:auto;
+    margin-right:auto;
+    text-align:center;
+    /* justify-content:space-evenly; */
+    gap:16px;
+
+
+}
+
+.heading{
+    color: hsl(218, 44%, 22%);
+    font-family: inherit;
+    font-weight:bold;
+    font-size:22px;
+    line-height:120%;
+    margin-left:16px;
+    margin-right:16px;
+}
+
+.mainText{
+    color: hsl(216, 15%, 48%);
+    font-family: inherit;
+    font-weight: regular;
+    font-size:15px;
+    line-height:140%;
+    letter-spacing: 0.2px;
+        margin-left:16px;
+    margin-right:16px;
+}

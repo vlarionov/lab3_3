@@ -1,0 +1,246 @@
+body {
+    height:960px;
+    width:1440px;
+    background-color:hsl(47, 88%, 63%);
+    font-family: "Figtree", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content{
+    height: 522px;
+    width: 384px;
+    background-color: hsl(0, 0%, 100%);
+    border-radius:20px;
+    /* margin:24px; */ /*this doesn't appear to do anything*/
+
+    display:flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    border: 1px solid hsl(0, 0%, 7%);
+    gap:24px;
+    margin:24px;
+
+    box-shadow: 10px 10px 0px 1px hsl(0, 0%, 7%);
+
+}
+
+#logo{
+    margin-top:24px;
+    width:336px;
+    height:200px;
+    border-radius:10px;
+
+    margin-left:auto;
+    margin-right:auto;
+    
+}
+
+.text{
+    /* width: 288px; */
+    display:flex;
+    flex-direction:column;
+    /* margin-left:auto;
+    margin-right:auto; */
+    text-align:left; 
+    /* justify-content:space-evenly; */
+    gap:12px;
+    margin-left: 24px;
+    margin-right: 24px;
+
+
+}
+
+.category{
+    width: fit-content;
+    background-color:hsl(47, 88%, 63%);
+    border-radius:4px;
+    padding-top: 4px;
+    padding-bottom:4px;
+    padding-left:12px;
+    padding-right:12px;
+    font-weight:800;
+    color: hsl(0, 0%, 7%);
+    font-size:14px;
+    line-height:150%;
+}
+
+.publishDate{
+    color: hsl(0, 0%, 7%);
+    font-size:14px;
+    line-height:150%;
+    font-weight: medium;
+}
+
+.title{
+    font-weight:800;
+    color: hsl(0, 0%, 7%);
+    font-size:24px;
+    line-height:150%;
+}
+
+.title:hover{
+    font-weight:800;
+    color: hsl(47, 88%, 63%);
+    font-size:24px;
+    line-height:150%;
+}
+
+.description{
+    color: hsl(0, 0%, 42%);
+    font-size:16px;
+    line-height:150%;
+    font-weight: medium;
+
+}
+
+.author{
+    display:flex;
+    column-gap:12px;
+    align-items:center;
+    margin-left:-208px;
+
+}
+
+#userPic{
+    /* margin-top:24px; */
+    width:32px;
+    height:auto;
+    /* border-radius:10px;
+
+    margin-left:auto;
+    margin-right:auto; */
+    
+}
+
+.authorName{
+    color: hsl(0, 0%, 7%);
+    font-size:14px;
+    line-height:150%;
+    font-weight: 800;
+}
+
+/* Now I basically need to change everything for a mobile screen... */
+@media screen and (max-width: 600px) {
+    body {
+        height:812px;
+        width:375px;
+        background-color:hsl(47, 88%, 63%);
+        font-family: "Figtree", sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .content{
+        height: 501px;
+        width: 327px;
+        background-color: hsl(0, 0%, 100%);
+        border-radius:20px;
+        /* margin:24px; */ /*this doesn't appear to do anything*/
+
+        display:flex;
+        flex-direction: column;
+        /* justify-content: center; */
+        align-items: center;
+        border: 1px solid hsl(0, 0%, 7%);
+        gap:24px;
+        margin:24px;
+
+        box-shadow: 9px 8px 0px 1px hsl(0, 0%, 7%);
+
+    }
+
+    /* .image{
+        max-width:279px;
+        max-height:200px;
+        overflow:hidden;
+        border-radius:10px;
+        object-fit:cover;
+    } */
+
+    #logo{
+        margin-top:24px;
+        max-width:279px;
+        max-height:200px;
+        /* overflow:hidden;
+        border-collapse: separate; 
+        perspective: 1px; */
+        object-fit:cover;
+
+        border-radius:10px;
+
+        margin-left:auto;
+        margin-right:auto;
+        
+    }
+
+    .text{
+        /* width: 288px; */
+        display:flex;
+        flex-direction:column;
+        /* margin-left:auto;
+        margin-right:auto; */
+        text-align:left; 
+        /* justify-content:space-evenly; */
+        gap:12px;
+        margin-left: 24px;
+        margin-right: 24px;
+
+
+    }
+
+    .category{
+        width: fit-content;
+        background-color:hsl(47, 88%, 63%);
+        border-radius:4px;
+        padding-top: 4px;
+        padding-bottom:4px;
+        padding-left:12px;
+        padding-right:12px;
+        font-weight:800;
+        color: hsl(0, 0%, 7%);
+        font-size:12px;
+        line-height:150%;
+    }
+
+    .publishDate{
+        color: hsl(0, 0%, 7%);
+        font-size:12px;
+        line-height:150%;
+        font-weight: medium;
+    }
+
+    .title{
+        font-weight:800;
+        color: hsl(0, 0%, 7%);
+        font-size:20px;
+        line-height:150%;
+    }
+
+    .title:hover{
+        font-weight:800;
+        color: hsl(47, 88%, 63%);
+        font-size:20px;
+        line-height:150%;
+    }
+
+    .description{
+        color: hsl(0, 0%, 42%);
+        font-size:14px;
+        line-height:150%;
+        font-weight: medium;
+
+    }
+
+    .author{
+        display:flex;
+        column-gap:12px;
+        align-items:center;
+        margin-left:-150px;
+
+    }
+
+}

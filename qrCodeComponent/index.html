@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <title>Frontend Mentor | QR code component</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+
+    <!-- don't need this anymore -->
+    <!-- <link rel="stylesheet" href="style.css" /> -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body style="width: 1440px; height: 960px" class=" bg-info d-flex flex-column align-items-center justify-content-center">
+    <main>
+      <!-- this used to be the content container -->
+      <div style="width:320px; height:499px" class="bg-light d-flex flex-column align-items-center border rounded-4">
+
+        <div id="image">
+          <img
+            src="./images/image-qr-code.png"
+            id="qrCode"
+            alt="Italian Trulli"
+            class="img-fluid border-0 rounded-5 p-3"
+          />
+        </div>
+
+        <!-- this used to be the text container -->
+        <div class="text-center d-flex flex-column gap-3 ps-4 pe-4">
+          <!-- this used to be the heading class -->
+          <div class="fs-5 fw-bold">
+            Improve your front-end skills by building projects
+          </div>
+
+          <!-- this used to be the mainText class -->
+          <div class="fs-6 text-secondary">
+            Scan the QR code to visit Frontend Mentor and take your coding
+            skills to the next level
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Vladislav Larionov</a>.
+  </div> -->
+  </body>
+</html>
